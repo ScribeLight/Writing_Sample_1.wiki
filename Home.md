@@ -1,6 +1,6 @@
 # Table of Contents
-1. [My Topic Title](#My-Topic-Title)
-2. [My topic subtitle](#my-topic-subtitle)
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](##this-is-a-long-title-for-a-place-to-link-to)
 
 
 # Heading 1
@@ -17,7 +17,7 @@ Here is my text.
 
 ## Heading 2
 
-### Heading 3
+### This is a long title for a place to link to
 
 
 Welcome to the Writing_Sample_1 wiki!
