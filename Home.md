@@ -19,7 +19,12 @@ Here is my text.
 
 ### This is a long title for a place to link to
 
-
 Welcome to the Writing_Sample_1 wiki!
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=YhpcrNd4wqo">
+         <img src="https://img.youtube.com/vi/YhpcrNd4wqo/0.jpg" style="width:100%;">
+      </a>
+</div>
